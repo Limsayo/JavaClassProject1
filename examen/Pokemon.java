@@ -29,7 +29,6 @@ public class Pokemon {
     }
 
     // setters et getters 
-
     public String getNom() {
         return nom;
     }

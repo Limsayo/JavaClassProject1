@@ -1,3 +1,4 @@
+//commentaires trouvables sur PokemonFeu.java
 public class PokemonEau extends Pokemon {
     public PokemonEau(String nom, int hp, int atk) {
         super(nom, hp, atk);
@@ -23,5 +24,7 @@ public class PokemonEau extends Pokemon {
         int newHp = p.getHp() - degats;
         p.setHp(newHp); // Réduction des points de vie
         System.out.println(this.getNom() + " inflige " + degats + " dégâts à " + p.getNom() + ".");
+        System.out.println("Les Hp de " + p.getNom() + "Baissent à " + newHp);   
     }
+
 }
